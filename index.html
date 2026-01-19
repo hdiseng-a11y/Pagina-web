@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto de Investigación</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+        }
+
+        header {
+            background-color: #6a5acd;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #483d8b;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #7b68ee;
+        }
+
+        section {
+            display: none;
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .active {
+            display: block;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 50%;
+            border: 5px solid #6a5acd;
+        }
+
+        iframe {
+            width: 100%;
+            height: 500px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        h3 {
+            color: #6a5acd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Proyecto de Investigación</h1>
+    <h2>Sasami Pilaquinga</h2>
+</header>
+
+<nav>
+    <a onclick="mostrar('perfil')">Perfil</a>
+    <a onclick="mostrar('redes')">Redes</a>
+    <a onclick="mostrar('soporte')">Soporte</a>
+    <a onclick="mostrar('analisis')">Análisis</a>
+</nav>
+
+<section id="perfil" class="active">
+    <h3>Foto de Perfil</h3>
+    <img src="perfil.jpg" alt="Foto de perfil">
+    <p>Estudiante comprometida con el aprendizaje y la investigación.</p>
+</section>
+
+<section id="redes">
+    <h3>Redes</h3>
+    <p>Las redes permiten la comunicación e intercambio de información entre dispositivos.</p>
+</section>
+
+<section id="soporte">
+    <h3>Soporte</h3>
+    <p>El soporte técnico garantiza el correcto funcionamiento de sistemas y redes.</p>
+</section>
+
+<section id="analisis">
+    <h3>Análisis (PDF)</h3>
+    <iframe src="analisis.pdf"></iframe>
+</section>
+
+<footer>
+    <p>© 2026 - Proyecto Escolar</p>
+</footer>
+
+<script>
+    function mostrar(id) {
+        let secciones = document.querySelectorAll("section");
+        secciones.forEach(sec => sec.classList.remove("active"));
+        document.getElementById(id).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
